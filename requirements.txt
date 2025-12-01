@@ -1,0 +1,5 @@
+openai-whisper==20231117
+pyaudio==0.2.14
+numpy==1.26.4
+reportlab==4.1.0
+keyboard==0.13.5
